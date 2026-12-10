@@ -1,13 +1,14 @@
 {
-    "name": "@apacheli/jsx",
-    "version": "0.3.3",
-    "main": "./jsx-runtime.js",
-    "files": [
-        "./jsx-dev-runtime.js",
-        "./jsx-runtime.js"
-    ],
-    "devDependencies": {
-        "preact-render-to-string": "^6.6.6",
-        "react-dom": "^19.2.4"
-    }
+  "name": "@apacheli/jsx",
+  "version": "0.4.0",
+  "files": [
+    "./jsx-dev-runtime.js",
+    "./jsx-runtime.js"
+  ],
+  "main": "./jsx-runtime.js",
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "preact-render-to-string": "^6.6.6",
+    "react-dom": "^19.2.4"
+  }
 }
